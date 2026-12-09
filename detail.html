@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan — NEW TAB studio</title>
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="detail">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="ic-arrow" viewBox="0 0 32 32">
+      <path d="M8 24 L24 8 M11 8 H24 V21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+  </svg>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item" data-phrase>LANDING PAGE   +   WEB DESIGN   +   FAST DELIVERY   +   MOBILE FIRST   +   </div>
+    </div>
+  </div>
+
+  <main class="detail">
+    <div class="wrap">
+      <a class="back" href="index.html#services">
+        <svg aria-hidden="true"><use href="#ic-arrow" /></svg> Kembali
+      </a>
+
+      <article class="detail-head">
+        <span class="num" data-d="num"></span>
+        <div class="service-body">
+          <h1 data-chars data-d="title"></h1>
+          <p class="desc" data-d="short"></p>
+        </div>
+      </article>
+
+      <div class="detail-long" data-motion data-d="long"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="logo" href="index.html" aria-label="NEW TAB studio">
+        <img src="assets/logo.png" alt="" onerror="this.parentNode.classList.add('no-img')" />
+        <span class="logo-text"><b>N</b>EW TAB</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html#services">SERVICES</a>
+        <a href="index.html#work">WORK</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+      <p class="footer-copy">© 2026 NEWTAB studio.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+  <script src="java.js"></script>
+</body>
+</html>
