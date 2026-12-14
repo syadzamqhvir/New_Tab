@@ -364,3 +364,40 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+
+@media (max-width: 720px) {
+  /* Area sentuh menu lebih besar */
+  .nav { align-items: center; gap: .75rem; }
+  .nav-links { padding-top: 0; }
+  .nav-links a { padding-block: .6rem; }
+
+  /* Hero tidak terlalu tinggi di HP */
+  .hero { min-height: 70vh; min-height: 70svh; }
+
+  /* Panah hanya sejajar judul, deskripsi memakai lebar penuh */
+  .service-body { padding-right: 0; min-width: 0; }
+  .service-body h3 { padding-right: 56px; overflow-wrap: break-word; }
+  .service-body p { line-height: 1.55; }
+
+  /* Halaman detail */
+  .detail-head .service-body h1 { overflow-wrap: break-word; }
+  .detail-long { line-height: 1.7; }
+
+  /* Footer disusun ke bawah agar rapi */
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .footer-links { flex-wrap: wrap; }
+  .footer-links a { padding-block: .5rem; }
+}
+
+/* HP kecil */
+@media (max-width: 420px) {
+  .nav { padding-inline: 1rem; }
+  .nav .logo img { width: 112px; }
+  .nav-links { gap: .75rem; font-size: .8rem; }
+
+  .hero-title { font-size: min(3.4rem, 14.5vw); }
+
+  /* Nomor di atas judul agar teks tidak sempit */
+  .service, .detail-head { grid-template-columns: 1fr; row-gap: .5rem; }
+  .cta h2 { font-size: min(2.4rem, 10.5vw); }
+}
