@@ -9,7 +9,6 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Dipisah per keluarga supaya satu font gagal tidak membatalkan yang lain -->
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet" />
@@ -17,10 +16,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@300;400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
 </head>
 <body data-page="home">
 
-  <!-- Sprite ikon -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="ic-circle-arrow" viewBox="0 0 97 92">
       <ellipse cx="48.5" cy="46" rx="47.5" ry="45" fill="none" stroke="currentColor" stroke-width="1" />
@@ -32,7 +31,6 @@
   </svg>
 
   <main>
-    <!-- ================= HERO ================= -->
     <div class="hero-wrap">
       <section class="hero" id="hero">
         <div class="hero-grid" data-speed="0.25" aria-hidden="true"></div>
@@ -60,7 +58,6 @@
       </section>
     </div>
 
-    <!-- ================= WHAT WE DO ================= -->
     <section class="what" id="services">
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
@@ -70,7 +67,7 @@
 
       <div class="wrap">
         <div class="what-head">
-          <p class="what-label" data-lines><span class="line"><span class="line-inner">What  we do?</span></span></p>
+          <p class="what-label" data-lines><span class="line"><span class="line-inner">What we do?</span></span></p>
           <h2 class="what-title" data-lines>
             <span class="line"><span class="line-inner">Website sederhana</span></span>
             <span class="line"><span class="line-inner">Dampak luar biasa.</span></span>
@@ -109,7 +106,6 @@
       </div>
     </section>
 
-    <!-- ================= HOW IT WORKS ================= -->
     <section class="work" id="work">
       <div class="wrap">
         <div class="work-grid">
@@ -149,7 +145,6 @@
       </div>
     </section>
 
-    <!-- ================= CTA ================= -->
     <section class="cta-wrap wrap" id="contact">
       <div class="cta">
         <div class="cta-grid" data-speed="0.3" aria-hidden="true"></div>
@@ -160,8 +155,8 @@
             <span class="line"><span class="line-inner lime">Buka tab baru.</span></span>
           </h2>
           <p class="lead" data-motion>Mari ubah ide sederhana menjadi website yang sulit diabaikan.</p>
-          <!-- GANTI href dengan nomor WhatsApp / email Anda -->
-          <script src="java.js" onerror="document.documentElement.classList.remove('js')"></script>
+          <!-- GANTI 628xxxxxxxxxx dengan nomor WhatsApp Anda -->
+          <a class="btn" href="https://wa.me/628xxxxxxxxxx?text=Halo%20NEW%20TAB%2C%20saya%20mau%20mulai%20project" target="_blank" rel="noopener">
             Mulai Project
             <svg aria-hidden="true"><use href="#ic-arrow" /></svg>
           </a>
@@ -185,11 +180,10 @@
     </div>
   </footer>
 
-  <!-- Libraries -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
-  <script src="java.js"></script>
+  <script src="java.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

@@ -1,0 +1,37 @@
+/* Dimuat setelah style.css */
+
+/* ---------- Logo dalam kapsul terang ---------- */
+.nav .logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: var(--paper);
+  border-radius: 999px;
+  box-shadow: 0 0 0 4px rgba(183, 255, 0, .35), 0 8px 24px rgba(0, 0, 0, .35);
+}
+.nav .logo img { width: clamp(120px, 14vw, 200px); }
+.nav .logo .logo-text { color: var(--ink); }
+.nav .logo .logo-text b { color: var(--lime-dark); }
+
+.cta-grid, .cta-vignette { pointer-events: none; }
+
+/* ---------- HP ---------- */
+@media (max-width: 720px) {
+  /* Logo di tengah, menu di bawahnya */
+  .nav { flex-direction: column; align-items: center; gap: 8px; padding-top: 16px; }
+  .nav .logo { padding: 8px 16px; }
+  .nav .logo img { width: 120px; }
+  .nav-links { gap: 28px; font-size: .9rem; }
+
+  .hero { min-height: 560px; min-height: max(520px, 78svh); padding-top: 96px; }
+  .hero-grid { top: 130px; opacity: .6; }
+  .hero-sub { padding-inline: 16px; }
+
+  .what-head { padding-top: 48px; }
+  .what-title { margin-top: 16px; font-size: 9vw; line-height: 1.2; }
+  .what-text { margin-top: 16px; line-height: 1.6; }
+
+  .cta-wrap { padding-inline: 12px; }
+  .cta { min-height: 440px; padding-block: 56px; }
+  .btn { width: 100%; max-width: 280px; }
+}
