@@ -51,7 +51,7 @@
 
   /* ---------- 1. LENIS (disinkronkan dengan GSAP ticker) ---------- */
   const lenis = new Lenis({
-    duration: 1.15,
+    duration: 0.9,
     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
     smoothWheel: true,
   });
@@ -267,8 +267,14 @@
   initParallax();
   initMotion();
 
-  let rz;
-  window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(buildMarquees, 250); });
+    let rz;
+  let lebar = window.innerWidth;
+window.addEventListener('resize', () => {
+  if (window.innerWidth === lebar) return;
+  lebar = window.innerWidth;
+  clearTimeout(rz);
+  rz = setTimeout(buildMarquees, 250);
+});
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { buildMarquees(); ScrollTrigger.refresh(); });
   window.addEventListener('load', () => ScrollTrigger.refresh());
 

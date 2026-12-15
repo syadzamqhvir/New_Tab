@@ -6,20 +6,13 @@
   <title>NEW TAB studio — Less scroll, more impact</title>
   <meta name="description" content="Website sederhana, dampak luar biasa. Business website, personal portofolio, dan website redesign." />
   <script>document.documentElement.classList.add('js');</script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@300;400&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;900&family=Montserrat:wght@300;400;600;700&family=Mozilla+Headline:wght@300;400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="responsive.css" />
 </head>
 <body data-page="home">
-
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="ic-circle-arrow" viewBox="0 0 97 92">
       <ellipse cx="48.5" cy="46" rx="47.5" ry="45" fill="none" stroke="currentColor" stroke-width="1" />
@@ -34,7 +27,6 @@
     <div class="hero-wrap">
       <section class="hero" id="hero">
         <div class="hero-grid" data-speed="0.25" aria-hidden="true"></div>
-
         <header class="nav">
           <a class="logo" href="#hero" aria-label="NEW TAB studio">
             <img src="assets/logo.png" alt="" onerror="this.parentNode.classList.add('no-img')" />
@@ -43,10 +35,10 @@
           <nav class="nav-links" aria-label="Utama">
             <a href="#services">Services</a>
             <a href="#work">Work</a>
+            <a href="#contoh">Desain</a>
             <a href="#contact">Contact</a>
           </nav>
         </header>
-
         <div class="hero-inner">
           <h1 class="hero-title" data-speed="-0.12">
             <span class="t" data-chars>NEW TAB</span>
@@ -64,7 +56,6 @@
           <div class="marquee-item" data-phrase>LANDING PAGE   +   WEB DESIGN   +   FAST DELIVERY   +   MOBILE FIRST   +   </div>
         </div>
       </div>
-
       <div class="wrap">
         <div class="what-head">
           <p class="what-label" data-lines><span class="line"><span class="line-inner">What we do?</span></span></p>
@@ -74,30 +65,27 @@
           </h2>
           <p class="what-text" data-lines><span class="line"><span class="line-inner">Kami membantu bisnis tampil lebih meyakinkan melalui website yang jelas, cepat, dan memiliki tujuan.</span></span></p>
         </div>
-
         <div class="services-list">
           <a class="service" href="detail.html?s=business" data-motion>
-            <span class="num" data-speed="0.05">01</span>
+            <span class="num">01</span>
             <div class="service-body">
-              <h3 data-chars>Business Website</h3>
+              <h3>Business Website</h3>
               <p>Solusi lengkap UMKM dengan desain modern, domain aktif, &amp; tombol WhatsApp. Praktis dan siap ningkatin omzet.</p>
             </div>
             <svg class="arrow" aria-hidden="true"><use href="#ic-circle-arrow" /></svg>
           </a>
-
           <a class="service" href="detail.html?s=portfolio" data-motion>
-            <span class="num" data-speed="0.05">02</span>
+            <span class="num">02</span>
             <div class="service-body">
-              <h3 data-chars>Personal Portofolio</h3>
+              <h3>Personal Portofolio</h3>
               <p>Tampil profesional di depan klien. Wadah digital minimalis dengan galeri karya estetik dan riwayat pengalaman dalam satu link praktis.</p>
             </div>
             <svg class="arrow" aria-hidden="true"><use href="#ic-circle-arrow" /></svg>
           </a>
-
           <a class="service" href="detail.html?s=redesign" data-motion>
-            <span class="num" data-speed="0.05">03</span>
+            <span class="num">03</span>
             <div class="service-body">
-              <h3 data-chars>Website Redesign</h3>
+              <h3>Website Redesign</h3>
               <p>Upgrade web lama jadi lebih segar. Tampilan baru yang lebih modern, responsif, dan nyaman digunakan agar pengunjung betah berlama-lama.</p>
             </div>
             <svg class="arrow" aria-hidden="true"><use href="#ic-circle-arrow" /></svg>
@@ -117,7 +105,6 @@
               <span class="line"><span class="line-inner">online.</span></span>
             </h2>
           </div>
-
           <div class="steps">
             <article class="step" data-motion>
               <p class="step-label">01 / BRIEF</p>
@@ -145,6 +132,41 @@
       </div>
     </section>
 
+    <section class="contoh wrap" id="contoh">
+      <h2>Pilih gaya website Anda</h2>
+      <p>Isi, warna, dan foto disesuaikan dengan usaha Anda.</p>
+      <div class="contoh-grid">
+
+        <article class="produk">
+          <div class="shot">
+            <img src="assets/dapuralis.png" alt="Tampilan website Dapur Alis" loading="lazy" />
+          </div>
+          <span class="tag">Demo aktif</span>
+          <h3>Website Kuliner</h3>
+          <p>Katalog menu, filter kategori, dan pesan lewat WhatsApp.</p>
+          <div class="aksi">
+            <a class="t-demo" href="https://dapurenterpreneur.vercel.app/" target="_blank" rel="noopener">Lihat demo</a>
+            <a class="t-pesan" href="https://wa.me/6288239251508?text=Halo%20NEW%20TAB%2C%20saya%20tertarik%20website%20seperti%20Website%20Kuliner." target="_blank" rel="noopener">Pesan seperti ini</a>
+          </div>
+        </article>
+
+        <article class="produk">
+          <div class="shot shot--ref">
+            <img src="assets/ref-portofolio.jpg" alt="" loading="lazy" onerror="this.remove()" />
+            <span class="shot-label">Personal Portofolio</span>
+          </div>
+          <span class="tag tag--ref">Referensi desain</span>
+          <h3>Personal Portofolio</h3>
+          <p>Galeri karya dan riwayat dalam satu link.</p>
+          <div class="aksi">
+            <a class="t-demo" href="https://dribbble.com/shots/19613335-Personal-Portfolio-Website" target="_blank" rel="noopener">Lihat referensi</a>
+            <a class="t-pesan" href="https://wa.me/6288239251508?text=Halo%20NEW%20TAB%2C%20saya%20tertarik%20website%20seperti%20Personal%20Portofolio." target="_blank" rel="noopener">Pesan seperti ini</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
     <section class="cta-wrap wrap" id="contact">
       <div class="cta">
         <div class="cta-grid" data-speed="0.3" aria-hidden="true"></div>
@@ -155,7 +177,6 @@
             <span class="line"><span class="line-inner lime">Buka tab baru.</span></span>
           </h2>
           <p class="lead" data-motion>Mari ubah ide sederhana menjadi website yang sulit diabaikan.</p>
-          <!-- GANTI 628xxxxxxxxxx dengan nomor WhatsApp Anda -->
           <a class="btn" href="https://wa.me/6288239251508?text=Halo%20NEW%20TAB%2C%20saya%20mau%20mulai%20project" target="_blank" rel="noopener">
             Mulai Project
             <svg aria-hidden="true"><use href="#ic-arrow" /></svg>
@@ -166,17 +187,30 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap footer-inner">
-      <a class="logo" href="#hero" aria-label="NEW TAB studio">
-        <img src="assets/logo.png" alt="" onerror="this.parentNode.classList.add('no-img')" />
-        <span class="logo-text"><b>N</b>EW TAB</span>
-      </a>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="#services">SERVICES</a>
-        <a href="#work">WORK</a>
-        <a href="#contact">CONTACT</a>
-      </nav>
-      <p class="footer-copy">© 2026 NEWTAB studio.</p>
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <a class="logo" href="#hero" aria-label="NEW TAB studio">
+            <img src="assets/logo-terang.png" alt="" onerror="this.parentNode.classList.add('no-img')" />
+            <span class="logo-text"><b>N</b>EW TAB</span>
+          </a>
+          <h3>Punya ide? Kami bantu jadikan website.</h3>
+        </div>
+        <nav class="foot-col" aria-label="Footer">
+          <b>Menu</b>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#contoh">Desain</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="foot-col">
+          <b>Hubungi</b>
+          <a href="https://wa.me/6288239251508" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.instagram.com/newtab.studio_?gwpx=MWF5dHhlZGhoN3FrNA==" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <p class="foot-big" aria-hidden="true">NEW TAB</p>
+      <p class="foot-copy">© 2026 NEWTAB studio.</p>
     </div>
   </footer>
 

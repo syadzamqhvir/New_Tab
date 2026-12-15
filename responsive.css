@@ -1,26 +1,10 @@
 /* Dimuat setelah style.css */
-
-/* ---------- Logo dalam kapsul terang ---------- */
-.nav .logo {
-  display: inline-flex;
-  align-items: center;
-  padding: 10px 20px;
-  background: var(--paper);
-  border-radius: 999px;
-  box-shadow: 0 0 0 4px rgba(183, 255, 0, .35), 0 8px 24px rgba(0, 0, 0, .35);
-}
-.nav .logo img { width: clamp(120px, 14vw, 200px); }
-.nav .logo .logo-text { color: var(--ink); }
-.nav .logo .logo-text b { color: var(--lime-dark); }
-
 .cta-grid, .cta-vignette { pointer-events: none; }
 
 /* ---------- HP ---------- */
 @media (max-width: 720px) {
   /* Logo di tengah, menu di bawahnya */
   .nav { flex-direction: column; align-items: center; gap: 8px; padding-top: 16px; }
-  .nav .logo { padding: 8px 16px; }
-  .nav .logo img { width: 120px; }
   .nav-links { gap: 28px; font-size: .9rem; }
 
   .hero { min-height: 560px; min-height: max(520px, 78svh); padding-top: 96px; }
@@ -28,10 +12,91 @@
   .hero-sub { padding-inline: 16px; }
 
   .what-head { padding-top: 48px; }
-  .what-title { margin-top: 16px; font-size: 9vw; line-height: 1.2; }
+  .what-title { margin-top: 16px; line-height: 1.2; }
   .what-text { margin-top: 16px; line-height: 1.6; }
 
   .cta-wrap { padding-inline: 12px; }
   .cta { min-height: 440px; padding-block: 56px; }
   .btn { width: 100%; max-width: 280px; }
+}
+
+
+/* ===== 1. What we do: lebih ringkas ===== */
+.marquee { height: clamp(44px, 4.5vw, 64px); }
+.marquee-item { font-size: clamp(.9rem, 1.4vw, 20px); }
+.what-head { padding-top: clamp(48px, 7vw, 96px); }
+.what-label { font-size: clamp(1rem, 1.4vw, 20px); }
+.what-title { margin-top: 16px; font-size: clamp(2rem, 4.2vw, 56px); line-height: 1.2; }
+.what-text { margin-top: 16px; max-width: 620px; font-size: clamp(1rem, 1.5vw, 20px); line-height: 1.6; }
+.services-list { margin-top: clamp(32px, 4vw, 56px); padding-bottom: clamp(48px, 6vw, 80px); }
+.service { grid-template-columns: 110px 1fr 80px; padding-block: clamp(20px, 2.6vw, 36px); transition: background-color .3s; }
+.service .num { padding-left: 0; font-size: clamp(1rem, 1.6vw, 22px); }
+.service-body h3 { font-size: clamp(1.4rem, 3vw, 40px); white-space: normal; }
+.service .service-body p { margin-top: 8px; max-width: 640px; font-size: clamp(.95rem, 1.25vw, 18px); line-height: 1.6; }
+.service .arrow { width: 52px; margin: 0; justify-self: end; }
+
+/* ===== 2. Logo: tanpa kotak, ukuran lebih tenang ===== */
+.nav .logo { align-items: center; }
+.nav .logo img, .footer .logo img { width: clamp(120px, 12vw, 176px); }
+.footer .logo .logo-text { color: #fff; }
+
+/* ===== 3. Footer ===== */
+.footer { margin-top: 64px; padding: 64px 0 24px; background: #1c1c1c; color: #bdbdbd; border-radius: 32px 32px 0 0; overflow: hidden; }
+.foot-top { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; padding-bottom: 40px; border-bottom: 1px solid #383838; }
+.foot-top h3 { margin: 20px 0 0; max-width: 360px; color: #fff; font: 600 clamp(1.3rem, 2.2vw, 30px)/1.35 var(--f-mont); }
+.foot-col { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.foot-col b { color: #fff; }
+.foot-col a { transition: color .25s, translate .25s; }
+.foot-col a:hover { color: var(--lime); translate: 4px 0; }
+.foot-big { margin: 24px 0 8px; text-align: center; white-space: nowrap; font: 400 14vw/1 var(--f-display);
+  background: linear-gradient(#5a5a5a, #1c1c1c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (min-width: 1440px) { .foot-big { font-size: 200px; } }
+.foot-copy { text-align: center; font: 400 .85rem var(--f-inter); }
+
+/* ===== HP ===== */
+@media (max-width: 720px) {
+  .what-title { font-size: 1.9rem; }
+  .service { grid-template-columns: 40px 1fr 40px; column-gap: 8px; }
+  .service .arrow { position: static; width: 36px; align-self: start; }
+  .service-body h3 { padding-right: 0; }
+  .footer { margin-top: 40px; padding-top: 40px; }
+  .foot-top { grid-template-columns: 1fr 1fr; }
+  .foot-top > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 420px) {
+  .service { grid-template-columns: 1fr 36px; }
+  .service .num { grid-column: 1 / -1; }
+}
+
+/* Logo versi terang */
+.nav .logo img { width: clamp(130px, 13vw, 190px); }
+.footer .logo img { width: clamp(150px, 16vw, 230px); }
+
+/* ===== Etalase desain ===== */
+.contoh { padding-bottom: clamp(56px, 8vw, 110px); }
+.contoh h2 { font: 700 clamp(1.9rem, 4.2vw, 56px)/1.2 var(--f-mont); }
+.contoh > p { margin-top: 8px; color: var(--muted); }
+.contoh-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+.produk { background: #fff; border-radius: 24px; padding: 16px 16px 22px; display: flex; flex-direction: column; align-items: flex-start; transition: translate .35s var(--ease), box-shadow .35s; }
+.produk:hover { translate: 0 -6px; box-shadow: 0 22px 40px #0000001a; }
+
+/* Screenshot project */
+.shot { width: 100%; aspect-ratio: 16/10; border-radius: 14px; overflow: hidden; background: #eee; border: 1px solid #0000000f; position: relative; }
+.shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+
+/* Placeholder referensi (tampil kalau gambar belum ada) */
+.shot--ref { display: grid; place-items: center; background: #f2f2f2 repeating-linear-gradient(45deg, #0000000a 0 10px, transparent 10px 20px); }
+.shot--ref img { position: absolute; inset: 0; }
+.shot-label { font: 600 1rem var(--f-mont); color: #888; }
+
+.tag { margin-top: 16px; padding: 3px 12px; border-radius: 20px; background: var(--lime-tint); font-size: .8rem; font-weight: 600; }
+.tag--ref { background: #eee; color: #555; }
+.produk h3 { margin-top: 10px; font: 700 1.35rem/1.3 var(--f-mont); }
+.produk p { margin-top: 6px; color: var(--muted); flex: 1; }
+.aksi { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.aksi a { padding: 10px 20px; border-radius: 40px; font-weight: 600; font-size: .9rem; border: 2px solid #000; }
+.aksi .t-pesan { background: #000; color: #b7ff00; }
+@media (max-width: 720px) {
+  .contoh-grid { grid-template-columns: 1fr; }
+  .nav-links { gap: 18px; }
 }
